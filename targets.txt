@@ -1,0 +1,12 @@
+github.com
+gitlab.com
+bitbucket.org
+twitter.com
+instagram.com
+reddit.com
+medium.com
+behance.net
+dribbble.com
+pinterest.com
+dev.to
+hashnode.com

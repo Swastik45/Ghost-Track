@@ -1,0 +1,16 @@
+# Compiled Binaries
+build/
+ghost-trace
+*.o
+
+# Logs and Audit Data
+logs/
+*.log
+audit_trail.txt
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Optional: Text targets (if you want to keep your list private)
+# targets.txt
