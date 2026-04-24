@@ -26,3 +26,58 @@ To build Ghost-Trace, you need the GCC compiler and the `libcurl` development li
 ```bash
 # On Ubuntu/Debian
 sudo apt-get install libcurl4-openssl-dev
+
+# On macOS (with Homebrew)
+brew install curl
+
+# On other systems, install libcurl development headers accordingly
+```
+
+## 🏗 Installation & Building
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd ghost-track
+   ```
+
+2. **Build the project:**
+   ```bash
+   make
+   ```
+   This will compile the source code and create the executable in the `build/` directory.
+
+## 🚀 Usage
+
+Run the auditor with a username to search across configured platforms:
+
+```bash
+./build/ghost-track <username>
+```
+
+### Example
+
+```bash
+./build/ghost-track john_doe
+```
+
+The tool will perform parallel searches across platforms listed in `targets.txt` and display results in the terminal. Audit logs are saved in `logs/audit_trail.txt` with integrity signatures.
+
+### Adding Custom Targets
+
+Edit `targets.txt` to add or remove platforms for auditing. Each line should contain a domain (e.g., `example.com`).
+
+## 📁 Project Structure
+
+- `src/`: Source code files
+- `include/`: Header files
+- `build/`: Compiled executable
+- `logs/`: Audit logs and integrity signatures
+- `targets.txt`: List of platforms to audit
+- `Makefile`: Build configuration
+
+## 🔒 Security & Integrity
+
+- All audit results are logged with thread-safe mutex protection
+- Each session generates a unique integrity signature to verify log authenticity
+- HTTPS-only connections ensure secure data transmission
